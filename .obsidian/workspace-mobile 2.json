@@ -1,0 +1,200 @@
+{
+  "main": {
+    "id": "10959fba1ecb76e5",
+    "type": "split",
+    "children": [
+      {
+        "id": "9ab77aee4bb629a8",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "76e49b58e02ab5ad",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "02-Literature/1-Excerpt/1909年Poynting发现圆极化的激光带有自旋角动量.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "1909年Poynting发现圆极化的激光带有自旋角动量"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "8590229ba0d328f2",
+    "type": "mobile-drawer",
+    "children": [
+      {
+        "id": "137e8b9d791e373d",
+        "type": "leaf",
+        "state": {
+          "type": "file-explorer",
+          "state": {
+            "sortOrder": "alphabetical",
+            "autoReveal": false
+          },
+          "icon": "lucide-folder-closed",
+          "title": "Files"
+        }
+      },
+      {
+        "id": "cc84ec0b4394f973",
+        "type": "leaf",
+        "state": {
+          "type": "search",
+          "state": {
+            "query": "",
+            "matchingCase": false,
+            "explainSearch": false,
+            "collapseAll": false,
+            "extraContext": false,
+            "sortOrder": "alphabetical"
+          },
+          "icon": "lucide-search",
+          "title": "Search"
+        }
+      },
+      {
+        "id": "28487ce7fb877562",
+        "type": "leaf",
+        "state": {
+          "type": "tag",
+          "state": {
+            "sortOrder": "frequency",
+            "useHierarchy": true,
+            "showSearch": false,
+            "searchQuery": ""
+          },
+          "icon": "lucide-tags",
+          "title": "Tags"
+        }
+      },
+      {
+        "id": "35f855bd983e80f9",
+        "type": "leaf",
+        "state": {
+          "type": "bookmarks",
+          "state": {},
+          "icon": "lucide-bookmark",
+          "title": "Bookmarks"
+        }
+      }
+    ],
+    "currentTab": 0
+  },
+  "right": {
+    "id": "e893835ea8ea508d",
+    "type": "mobile-drawer",
+    "children": [
+      {
+        "id": "342c0848001ae065",
+        "type": "leaf",
+        "state": {
+          "type": "backlink",
+          "state": {
+            "file": "02-Literature/1-Excerpt/1909年Poynting发现圆极化的激光带有自旋角动量.md",
+            "collapseAll": false,
+            "extraContext": false,
+            "sortOrder": "alphabetical",
+            "showSearch": false,
+            "searchQuery": "",
+            "backlinkCollapsed": false,
+            "unlinkedCollapsed": true
+          },
+          "icon": "links-coming-in",
+          "title": "Backlinks"
+        }
+      },
+      {
+        "id": "fb490df588332464",
+        "type": "leaf",
+        "state": {
+          "type": "outgoing-link",
+          "state": {
+            "file": "02-Literature/1-Excerpt/1909年Poynting发现圆极化的激光带有自旋角动量.md",
+            "linksCollapsed": false,
+            "unlinkedCollapsed": true
+          },
+          "icon": "links-going-out",
+          "title": "Outgoing links"
+        }
+      },
+      {
+        "id": "4d5cb197afb659ae",
+        "type": "leaf",
+        "state": {
+          "type": "outline",
+          "state": {
+            "file": "02-Literature/1-Excerpt/1909年Poynting发现圆极化的激光带有自旋角动量.md",
+            "followCursor": false,
+            "showSearch": false,
+            "searchQuery": ""
+          },
+          "icon": "lucide-list",
+          "title": "Outline"
+        }
+      }
+    ],
+    "currentTab": 0
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "76e49b58e02ab5ad",
+  "lastOpenFiles": [
+    "04 文献笔记/202505311209 激光归一化矢量.md",
+    "04 文献笔记/202505311637 CFL条件算法.md",
+    "04 文献笔记/矢量是不依赖于坐标系的.md",
+    "04 文献笔记/全光逆康普顿散射源是由激光驱动电子加速与辐射的光源.md",
+    "08-Assets/PixPin_2025-11-08_16-15-06.png",
+    "08-Assets/PixPin_2025-11-08_15-01-59.png",
+    "08-Assets/PixPin_2025-11-16_23-20-38.png",
+    "04 文献笔记/类betatron辐射区别于传统通过LWFA机制的betatron辐射.md",
+    "04 文献笔记/202510231123 CFL条件概念.md",
+    "04 文献笔记/首次的逆康普顿散射实验.md",
+    "04 文献笔记/激光等离子体的辐射源的发展离不开CPA技术的出现.md",
+    "04 文献笔记/202509271502 激光电子加速代表性实验一览表.md",
+    "04 文献笔记/202506202153 高斯激光标量电场表达式.md",
+    "04 文献笔记/X射线和伽马射线辐射的发展历史.md",
+    "04 文献笔记/202510170947 关于epoch中激光模块的轮廓的输入.md",
+    "04 文献笔记/202506061517 相对论诱导透明效应（RIT）.md",
+    "04 文献笔记/202506262028 锁模.md",
+    "04 文献笔记/202508241916 涡旋激光的应用潜力.md",
+    "04 文献笔记/激光于1960年发明.md",
+    "04 文献笔记/202506061853 等离子体透明后的临界密度.md",
+    "04 文献笔记/目前产生高品质辐射源的技术难点亮度低、持续时间较长、发散角大、传统装置好但是成本局限.md",
+    "04 文献笔记/202506262026 啁啾放大技术.md",
+    "04 文献笔记/康普顿逆散射是产生伽马射线的主要途径之一.md",
+    "08-Assets/Pasted image 20260201165955.png",
+    "04 文献笔记/强场QED实验的进行产生伽马射线和正负电子对.md",
+    "08-Assets/Pasted image 20260323211533.png",
+    "04 文献笔记/强激光为物理学研究提供了更多的发展空间.md",
+    "04 文献笔记/非线性（逆）康普顿散射已经在实验中被观测到但是量子效应微弱.md",
+    "04 文献笔记/基于激光尾波加速的辐射机制分为三种.md",
+    "04 文献笔记/202508241911 少周期光脉冲的制备.md",
+    "04 文献笔记/202508241926 相对论涡旋激光实现强度.md",
+    "08-Assets/Pasted image 20250811144329.png",
+    "08-Assets/Pasted image 20250626202627.png",
+    "08-Assets/Pasted image 20250531165042.png",
+    "08-Assets/Pasted image 20250807143646.png",
+    "08-Assets/Pasted image 20250607143817.png",
+    "08-Assets/工作簿2.xlsx",
+    "08-Assets/陈致逸,HOYO-MiX - Dawn Winery Theme 晨曦酒庄.mp3",
+    "06-Projects/99-使用obsidian搞科研/使用obsidian搞科研.canvas",
+    "08-Assets/PM.mp4"
+  ]
+}
