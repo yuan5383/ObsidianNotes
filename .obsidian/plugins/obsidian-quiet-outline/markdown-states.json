@@ -241,11 +241,11 @@
     "scroll": 0,
     "cursor": {
       "from": {
-        "line": 13,
-        "ch": 0
+        "line": 7,
+        "ch": 218
       },
       "to": {
-        "line": 13,
+        "line": 7,
         "ch": 0
       }
     },
@@ -9959,7 +9959,7 @@
     "expandedKeys": []
   },
   "01-Diary/日志存档/2026-05-17.md": {
-    "scroll": 0,
+    "scroll": 3.7398373983739837,
     "cursor": {
       "from": {
         "line": 5,
@@ -9995,6 +9995,20 @@
       },
       "to": {
         "line": 6,
+        "ch": 0
+      }
+    },
+    "expandedKeys": []
+  },
+  "01-Diary/日志存档/2026-05-15.md": {
+    "scroll": 0,
+    "cursor": {
+      "from": {
+        "line": 5,
+        "ch": 0
+      },
+      "to": {
+        "line": 5,
         "ch": 0
       }
     },
