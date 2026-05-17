@@ -16,7 +16,7 @@
   "markdown-importer": false,
   "zk-prefixer": true,
   "random-note": false,
-  "outline": true,
+  "outline": false,
   "word-count": true,
   "slides": false,
   "audio-recorder": false,

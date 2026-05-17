@@ -6,7 +6,6 @@
   "Enhanced editing",
   "obsidian-excel-to-markdown-table",
   "fix-math",
-  "obsidian-quiet-outline",
   "obsidian-latex-suite",
   "obsidian-tidy-footnotes",
   "nutstore-sync",
@@ -15,5 +14,7 @@
   "copilot",
   "notebook-navigator",
   "obsidian-hide-sidebars-when-narrow",
+  "obsidian-quiet-outline",
+  "pdf-plus",
   "obsidian-excalidraw-plugin"
 ]
