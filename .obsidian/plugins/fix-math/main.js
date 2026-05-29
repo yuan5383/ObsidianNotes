@@ -176,6 +176,12 @@ function splitByCodeFences(md) {
   return out;
 }
 function convertMath(text, stats) {
+  const inlineCodeSpans = [];
+  text = text.replace(/(`+)([^`\n]+)\1/g, (match) => {
+    const idx = inlineCodeSpans.length;
+    inlineCodeSpans.push(match);
+    return `\0CODE${idx}\0`;
+  });
   text = text.replace(
     /^>[ \t]*\\\[[ \t]*\r?\n([\s\S]*?)\r?\n>[ \t]*\\\][ \t]*$/gm,
     (_match, inner) => {
@@ -197,7 +203,7 @@ function convertMath(text, stats) {
   const bracketBlockRe = /^[ \t]*([#>\-*+0-9.]+\s*)?\[[ \t]*\r?\n([\s\S]*?)\r?\n[ \t]*\][ \t]*$/gm;
   const hasLaTeXCommand = (s) => /\\[a-zA-Z]+/.test(s);
   const inlineBackslashRe = /(^|[^\\])\\\((.+?)\\\)/g;
-  const isMathy = (s) => {
+  const isMathy = (s, strict = false) => {
     if (/[\\_^→∞±≥≤]|\\text\{/.test(s)) {
       return true;
     }
@@ -209,14 +215,16 @@ function convertMath(text, stats) {
     if (hasDigit && hasOp) {
       return true;
     }
-    if (/^\s*-?\d+(?:\.\d+)?\s*$/.test(s)) {
-      return true;
-    }
-    if (/^[a-zA-Z](?:'+)?$/.test(s.trim())) {
-      return true;
-    }
-    if (/^[A-Z]{2,}(?:'+)?$/.test(s.trim())) {
-      return true;
+    if (!strict) {
+      if (/^\s*-?\d+(?:\.\d+)?\s*$/.test(s)) {
+        return true;
+      }
+      if (/^[a-zA-Z](?:'+)?$/.test(s.trim())) {
+        return true;
+      }
+      if (/^[A-Z]{2,}(?:'+)?$/.test(s.trim())) {
+        return true;
+      }
     }
     if (/^[a-zA-Z]\s*[=<>+\-*/]\s*[a-zA-Z]/.test(s)) {
       return true;
@@ -238,7 +246,7 @@ $$`;
     bracketBlockRe,
     (m, prefix, inner) => {
       const p = prefix ?? "";
-      if (isMathy(inner)) {
+      if (isMathy(inner, true)) {
         stats.blockCount++;
         return `${p}$$
 ${inner.trim()}
@@ -291,7 +299,7 @@ $$`;
           const closeInline = (before.match(/\\\)/g) || []).length;
           if (openInline > closeInline)
             return match;
-          if (hasLaTeXCommand(inner) || isMathy(inner)) {
+          if (hasLaTeXCommand(inner) || isMathy(inner, true)) {
             stats.blockCount++;
             return `$$
 ${inner.trim()}
@@ -322,6 +330,9 @@ $$`;
     );
     return chunk;
   }).join("");
+  if (inlineCodeSpans.length > 0) {
+    out = out.replace(/\x00CODE(\d+)\x00/g, (_, idxStr) => inlineCodeSpans[parseInt(idxStr)]);
+  }
   return out;
 }
 function convertPlainParens(text, isMathy, stats) {

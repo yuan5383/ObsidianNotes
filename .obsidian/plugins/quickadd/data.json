@@ -71,13 +71,15 @@
       },
       "openFile": true,
       "openFileInMode": "default",
-      "setFileExistsBehavior": true,
-      "fileExistsMode": "Increment the file name",
       "fileOpening": {
         "location": "tab",
         "direction": "vertical",
         "focus": true,
         "mode": "default"
+      },
+      "fileExistsBehavior": {
+        "kind": "apply",
+        "mode": "increment"
       }
     },
     {
@@ -112,7 +114,7 @@
   "devMode": false,
   "templateFolderPath": "",
   "announceUpdates": "all",
-  "version": "2.12.0",
+  "version": "2.12.2",
   "globalVariables": {},
   "onePageInputEnabled": false,
   "disableOnlineFeatures": true,
@@ -220,6 +222,8 @@
     "migrateFileOpeningSettings": true,
     "setProviderModelDiscoveryMode": true,
     "backfillFileOpeningDefaults": true,
-    "migrateProviderApiKeysToSecretStorage": true
-  }
+    "migrateProviderApiKeysToSecretStorage": true,
+    "consolidateFileExistsBehavior": true
+  },
+  "macros": []
 }

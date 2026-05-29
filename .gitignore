@@ -1,5 +1,8 @@
 # macOS 系统文件
 .DS_Store
+.AppleDouble
+.LSOverride
+._*
 
 # Obsidian 工作区状态文件（临时文件，应忽略）
 .obsidian/workspace.json
@@ -13,3 +16,9 @@
 *.log
 *.tmp
 
+# 操作系统缩略图
+Thumbs.db
+
+# 如果使用了 Obsidian Git 插件自动备份，可以忽略临时同步文件
+*.tmp
+*.swp

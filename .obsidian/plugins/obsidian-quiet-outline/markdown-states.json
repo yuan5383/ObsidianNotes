@@ -70,15 +70,15 @@
     "expandedKeys": []
   },
   "01-Diary/本周事务/未命名 1.md": {
-    "scroll": 9.02406754032258,
+    "scroll": 9.22164818548387,
     "cursor": {
       "from": {
-        "line": 19,
-        "ch": 74
+        "line": 7,
+        "ch": 0
       },
       "to": {
-        "line": 19,
-        "ch": 74
+        "line": 12,
+        "ch": 1518
       }
     },
     "expandedKeys": []
@@ -101,15 +101,17 @@
     "scroll": 0,
     "cursor": {
       "from": {
-        "line": 18,
-        "ch": 9
+        "line": 10,
+        "ch": 0
       },
       "to": {
-        "line": 18,
-        "ch": 16
+        "line": 10,
+        "ch": 0
       }
     },
-    "expandedKeys": []
+    "expandedKeys": [
+      "item-3-0"
+    ]
   },
   "01-Diary/日志存档/2026-01-13.md": {
     "scroll": 0,
@@ -242,7 +244,7 @@
     "cursor": {
       "from": {
         "line": 7,
-        "ch": 218
+        "ch": 0
       },
       "to": {
         "line": 7,
@@ -252,14 +254,14 @@
     "expandedKeys": []
   },
   "01-Diary/本周事务/未命名 4.md": {
-    "scroll": 6.252427184466019,
+    "scroll": 0,
     "cursor": {
       "from": {
-        "line": 8,
+        "line": 7,
         "ch": 0
       },
       "to": {
-        "line": 8,
+        "line": 7,
         "ch": 0
       }
     },
@@ -280,15 +282,15 @@
     "expandedKeys": []
   },
   "01-Diary/本周事务/未命名 2.md": {
-    "scroll": 36.833333333333336,
+    "scroll": 35.875,
     "cursor": {
       "from": {
-        "line": 63,
-        "ch": 82
+        "line": 7,
+        "ch": 19
       },
       "to": {
-        "line": 63,
-        "ch": 82
+        "line": 7,
+        "ch": 19
       }
     },
     "expandedKeys": []
@@ -336,7 +338,7 @@
     "expandedKeys": []
   },
   "01-Diary/本周事务/估算逆法拉第效应产生磁场大小线偏振.md": {
-    "scroll": 0,
+    "scroll": 0.446064139941691,
     "cursor": {
       "from": {
         "line": 9,
@@ -353,25 +355,25 @@
     "scroll": 0,
     "cursor": {
       "from": {
-        "line": 11,
-        "ch": 4
+        "line": 19,
+        "ch": 0
       },
       "to": {
-        "line": 11,
-        "ch": 4
+        "line": 19,
+        "ch": 0
       }
     },
     "expandedKeys": []
   },
   "01-Diary/本周事务/未命名 5.md": {
-    "scroll": 44.629557291666664,
+    "scroll": 0,
     "cursor": {
       "from": {
-        "line": 9,
-        "ch": 0
+        "line": 32,
+        "ch": 66
       },
       "to": {
-        "line": 9,
+        "line": 32,
         "ch": 0
       }
     },
@@ -546,7 +548,7 @@
     "expandedKeys": []
   },
   "00-MOC/本周事务.md": {
-    "scroll": 0,
+    "scroll": 4.271812346461685,
     "cursor": {
       "from": {
         "line": 9,
@@ -574,7 +576,7 @@
     "expandedKeys": []
   },
   "00-MOC/投稿.md": {
-    "scroll": 92.20572916666667,
+    "scroll": 0,
     "cursor": {
       "from": {
         "line": 103,
@@ -1092,7 +1094,7 @@
     "expandedKeys": []
   },
   "01-Diary/本周事务/第一章大纲.md": {
-    "scroll": 116.80709219858156,
+    "scroll": 116.32872340425531,
     "cursor": {
       "from": {
         "line": 84,
@@ -1876,15 +1878,15 @@
     "expandedKeys": []
   },
   "01-Diary/本周事务/自聚焦效应以及衍射效应的结合会使得激光在传播过程中保持稳定不改变焦斑大小.md": {
-    "scroll": 10.179607109448082,
+    "scroll": 0,
     "cursor": {
       "from": {
-        "line": 13,
-        "ch": 70
+        "line": 17,
+        "ch": 58
       },
       "to": {
-        "line": 13,
-        "ch": 70
+        "line": 17,
+        "ch": 58
       }
     },
     "expandedKeys": []
@@ -1922,11 +1924,11 @@
     "cursor": {
       "from": {
         "line": 13,
-        "ch": 54
+        "ch": 61
       },
       "to": {
         "line": 13,
-        "ch": 54
+        "ch": 60
       }
     },
     "expandedKeys": []
@@ -1935,12 +1937,12 @@
     "scroll": 3.205501618122977,
     "cursor": {
       "from": {
-        "line": 7,
-        "ch": 50
+        "line": 8,
+        "ch": 64
       },
       "to": {
         "line": 8,
-        "ch": 0
+        "ch": 64
       }
     },
     "expandedKeys": []
@@ -2912,7 +2914,7 @@
     "expandedKeys": []
   },
   "01-Diary/本周事务/气体高次谐波存在电离阈值，激光强度不能过高.md": {
-    "scroll": 0.86084142394822,
+    "scroll": 0,
     "cursor": {
       "from": {
         "line": 7,
@@ -3909,12 +3911,12 @@
     "scroll": 0,
     "cursor": {
       "from": {
-        "line": 12,
-        "ch": 20
+        "line": 13,
+        "ch": 85
       },
       "to": {
-        "line": 12,
-        "ch": 32
+        "line": 13,
+        "ch": 85
       }
     },
     "expandedKeys": []
@@ -5449,11 +5451,11 @@
     "scroll": 0,
     "cursor": {
       "from": {
-        "line": 16,
+        "line": 12,
         "ch": 0
       },
       "to": {
-        "line": 16,
+        "line": 12,
         "ch": 0
       }
     },
@@ -7210,11 +7212,11 @@
     "expandedKeys": []
   },
   "03-Areas/(2024-06-01)-强激光场下的亮X-伽马射线发射和轻子对产生综述.md": {
-    "scroll": 166.24822695035462,
+    "scroll": 162.46308933002481,
     "cursor": {
       "from": {
         "line": 162,
-        "ch": 18
+        "ch": 94
       },
       "to": {
         "line": 162,
@@ -7259,12 +7261,12 @@
     "scroll": 0,
     "cursor": {
       "from": {
-        "line": 9,
-        "ch": 6
+        "line": 7,
+        "ch": 159
       },
       "to": {
-        "line": 9,
-        "ch": 6
+        "line": 7,
+        "ch": 0
       }
     },
     "expandedKeys": []
@@ -7970,7 +7972,7 @@
     "expandedKeys": []
   },
   "02-Projects/02-Python手册专题/像专业人士一样组织 Python 代码.md": {
-    "scroll": 494.99107142857144,
+    "scroll": 493.23660714285717,
     "cursor": {
       "from": {
         "line": 601,
@@ -7984,7 +7986,7 @@
     "expandedKeys": []
   },
   "01-Diary/本周事务/PIC模拟需要解析的最小空间特征和最快物理事件.md": {
-    "scroll": 1.6990291262135921,
+    "scroll": 0,
     "cursor": {
       "from": {
         "line": 19,
@@ -8012,15 +8014,15 @@
     "expandedKeys": []
   },
   "03-Areas/(2026-01-14)-Experimental-evidence-of-vortex-γ-photons-in-all-optical-inverse-compton-scattering.md": {
-    "scroll": 38.592168898809526,
+    "scroll": 0,
     "cursor": {
       "from": {
-        "line": 12,
-        "ch": 0
+        "line": 32,
+        "ch": 101
       },
       "to": {
-        "line": 12,
-        "ch": 0
+        "line": 32,
+        "ch": 101
       }
     },
     "expandedKeys": []
@@ -8082,14 +8084,14 @@
     "expandedKeys": []
   },
   "01-Diary/本周事务/Epoch粒子追踪轨迹.md": {
-    "scroll": 57.99404761904762,
+    "scroll": 51.089285714285715,
     "cursor": {
       "from": {
-        "line": 120,
-        "ch": 66
+        "line": 200,
+        "ch": 0
       },
       "to": {
-        "line": 67,
+        "line": 200,
         "ch": 0
       }
     },
@@ -8180,7 +8182,7 @@
     "expandedKeys": []
   },
   "03-Areas/2.2-Non‐linear-compton-scattering-(Yu-等,-2024,-p.-16).md": {
-    "scroll": 69.923828125,
+    "scroll": 73.11197916666667,
     "cursor": {
       "from": {
         "line": 105,
@@ -8197,7 +8199,7 @@
     ]
   },
   "03-Areas/2.1-Betatron-radiation-(Yu-等,-2024,-p.-13).md": {
-    "scroll": 84.19596354166667,
+    "scroll": 79.08421415441177,
     "cursor": {
       "from": {
         "line": 105,
@@ -8228,7 +8230,7 @@
     "expandedKeys": []
   },
   "03-Areas/Radiation-reaction-(Yu-等,-2024,-p.-24).md": {
-    "scroll": 155.24525669642858,
+    "scroll": 155.2648207720588,
     "cursor": {
       "from": {
         "line": 41,
@@ -8273,7 +8275,7 @@
     "expandedKeys": []
   },
   "01-Diary/本周事务/Blackburn 2020 Introduction.md": {
-    "scroll": 83.06392045454545,
+    "scroll": 79.2421875,
     "cursor": {
       "from": {
         "line": 96,
@@ -8373,21 +8375,21 @@
     "expandedKeys": []
   },
   "01-Diary/本周事务/拍瓦飞秒激光与近临界密度等离子体相互作用的电子加速及betatron辐射.md": {
-    "scroll": 44.629557291666664,
+    "scroll": 0.8155339805825242,
     "cursor": {
       "from": {
-        "line": 9,
+        "line": 10,
         "ch": 0
       },
       "to": {
-        "line": 9,
+        "line": 10,
         "ch": 0
       }
     },
     "expandedKeys": []
   },
   "01-Diary/本周事务/辐射的计算来源.md": {
-    "scroll": 178.017578125,
+    "scroll": 158.806640625,
     "cursor": {
       "from": {
         "line": 196,
@@ -8403,7 +8405,7 @@
     ]
   },
   "01-Diary/本周事务/基准测试、扩展与开放性问题.md": {
-    "scroll": 79.7734375,
+    "scroll": 78.969921875,
     "cursor": {
       "from": {
         "line": 7,
@@ -8419,7 +8421,7 @@
     ]
   },
   "01-Diary/本周事务/经典区域.md": {
-    "scroll": 42.17934782608695,
+    "scroll": 65.0087890625,
     "cursor": {
       "from": {
         "line": 7,
@@ -8435,7 +8437,7 @@
     ]
   },
   "01-Diary/本周事务/量子修正.md": {
-    "scroll": 140.328125,
+    "scroll": 137.44602272727272,
     "cursor": {
       "from": {
         "line": 171,
@@ -8549,7 +8551,7 @@
     "expandedKeys": []
   },
   "03-Areas/2.3-Photon-polarization-in-strong-laser-fields-(Yu-等,-2024,-p.-19).md": {
-    "scroll": 179.88392857142858,
+    "scroll": 176.52529761904762,
     "cursor": {
       "from": {
         "line": 11,
@@ -9063,11 +9065,11 @@
     "cursor": {
       "from": {
         "line": 14,
-        "ch": 41
+        "ch": 20
       },
       "to": {
         "line": 14,
-        "ch": 41
+        "ch": 20
       }
     },
     "expandedKeys": []
@@ -9171,7 +9173,7 @@
     "expandedKeys": []
   },
   "01-Diary/本周事务/单激光全光学康普顿散射源.md": {
-    "scroll": 1.1553398058252426,
+    "scroll": 14.708333333333334,
     "cursor": {
       "from": {
         "line": 11,
@@ -9370,12 +9372,12 @@
     "scroll": 0,
     "cursor": {
       "from": {
-        "line": 9,
-        "ch": 0
+        "line": 27,
+        "ch": 2382
       },
       "to": {
-        "line": 9,
-        "ch": 0
+        "line": 27,
+        "ch": 2382
       }
     },
     "expandedKeys": []
@@ -9637,7 +9639,7 @@
     "expandedKeys": []
   },
   "01-Diary/本周事务/非微扰强激光场QED中的计算框架.md": {
-    "scroll": 0,
+    "scroll": 16.907801418439718,
     "cursor": {
       "from": {
         "line": 7,
@@ -9682,26 +9684,26 @@
     "scroll": 0,
     "cursor": {
       "from": {
-        "line": 13,
-        "ch": 25
+        "line": 15,
+        "ch": 2
       },
       "to": {
-        "line": 13,
-        "ch": 0
+        "line": 15,
+        "ch": 2
       }
     },
     "expandedKeys": []
   },
   "01-Diary/本周事务/LG光的应用.md": {
-    "scroll": 3.6699029126213594,
+    "scroll": 0,
     "cursor": {
       "from": {
-        "line": 17,
-        "ch": 265
+        "line": 15,
+        "ch": 0
       },
       "to": {
-        "line": 17,
-        "ch": 265
+        "line": 15,
+        "ch": 0
       }
     },
     "expandedKeys": []
@@ -9749,7 +9751,7 @@
     "expandedKeys": []
   },
   "01-Diary/本周事务/答辩稿.md": {
-    "scroll": 27.416666666666668,
+    "scroll": 0,
     "cursor": {
       "from": {
         "line": 35,
@@ -9819,7 +9821,7 @@
     "expandedKeys": []
   },
   "03-Areas/非线性康普顿散射的实验.md": {
-    "scroll": 0,
+    "scroll": 1.3592233009708738,
     "cursor": {
       "from": {
         "line": 7,
@@ -9945,7 +9947,7 @@
     "expandedKeys": []
   },
   "01-Diary/本周事务/量子非线性程度是用量子非线性参数表示.md": {
-    "scroll": 0,
+    "scroll": 22.14173329894248,
     "cursor": {
       "from": {
         "line": 7,
@@ -10010,6 +10012,1531 @@
       "to": {
         "line": 5,
         "ch": 0
+      }
+    },
+    "expandedKeys": []
+  },
+  "01-Diary/本周事务/测试虚拟pdf.md": {
+    "scroll": 0,
+    "cursor": {
+      "from": {
+        "line": 7,
+        "ch": 218
+      },
+      "to": {
+        "line": 7,
+        "ch": 0
+      }
+    },
+    "expandedKeys": []
+  },
+  "LiteratureNotes/zt-import/你好.md": {
+    "scroll": 0,
+    "cursor": {
+      "from": {
+        "line": 0,
+        "ch": 0
+      },
+      "to": {
+        "line": 0,
+        "ch": 0
+      }
+    },
+    "expandedKeys": []
+  },
+  "LiteratureNotes/zotero-item-2792.md": {
+    "scroll": 0,
+    "cursor": {
+      "from": {
+        "line": 13,
+        "ch": 670
+      },
+      "to": {
+        "line": 13,
+        "ch": 670
+      }
+    },
+    "expandedKeys": []
+  },
+  "LiteratureNotes/zotero-item.md": {
+    "scroll": 15.016927083333334,
+    "cursor": {
+      "from": {
+        "line": 27,
+        "ch": 0
+      },
+      "to": {
+        "line": 27,
+        "ch": 0
+      }
+    },
+    "expandedKeys": []
+  },
+  "LiteratureNotes/chen2025Wellcollimated.md": {
+    "scroll": 0,
+    "cursor": {
+      "from": {
+        "line": 5,
+        "ch": 0
+      },
+      "to": {
+        "line": 5,
+        "ch": 0
+      }
+    },
+    "expandedKeys": []
+  },
+  "LiteratureNotes/zt-import/你好 1.md": {
+    "scroll": 0,
+    "cursor": {
+      "from": {
+        "line": 0,
+        "ch": 0
+      },
+      "to": {
+        "line": 0,
+        "ch": 0
+      }
+    },
+    "expandedKeys": []
+  },
+  "LiteratureNotes/zt-import/注释 (2026_5_17 20_07_16).md": {
+    "scroll": 0,
+    "cursor": {
+      "from": {
+        "line": 12,
+        "ch": 0
+      },
+      "to": {
+        "line": 12,
+        "ch": 0
+      }
+    },
+    "expandedKeys": []
+  },
+  "01-Diary/本周事务/LG 模式的由来.md": {
+    "scroll": 6.252427184466019,
+    "cursor": {
+      "from": {
+        "line": 7,
+        "ch": 0
+      },
+      "to": {
+        "line": 7,
+        "ch": 0
+      }
+    },
+    "expandedKeys": []
+  },
+  "01-Diary/本周事务/LG模式的由来.md": {
+    "scroll": 6.252427184466019,
+    "cursor": {
+      "from": {
+        "line": 7,
+        "ch": 0
+      },
+      "to": {
+        "line": 7,
+        "ch": 0
+      }
+    },
+    "expandedKeys": []
+  },
+  "LiteratureNotes/zhang2026Tailoring.md": {
+    "scroll": 0,
+    "cursor": {
+      "from": {
+        "line": 9,
+        "ch": 248
+      },
+      "to": {
+        "line": 9,
+        "ch": 248
+      }
+    },
+    "expandedKeys": []
+  },
+  "LiteratureNotes/zhang2026Tailori.md": {
+    "scroll": 2.4512635379061374,
+    "cursor": {
+      "from": {
+        "line": 20,
+        "ch": 0
+      },
+      "to": {
+        "line": 20,
+        "ch": 0
+      }
+    },
+    "expandedKeys": []
+  },
+  "04-Resources/02-Mac电脑操作手册/杀死 iCloud文件同步后台进程.md": {
+    "scroll": 0,
+    "cursor": {
+      "from": {
+        "line": 11,
+        "ch": 97
+      },
+      "to": {
+        "line": 11,
+        "ch": 97
+      }
+    },
+    "expandedKeys": []
+  },
+  "LiteratureNotes/lv2026laguerre.md": {
+    "scroll": 13.63382875744207,
+    "cursor": {
+      "from": {
+        "line": 7,
+        "ch": 0
+      },
+      "to": {
+        "line": 7,
+        "ch": 0
+      }
+    },
+    "expandedKeys": []
+  },
+  "Clippings/圆偏振 - 维基百科，自由的百科全书.md": {
+    "scroll": 55.58221726190476,
+    "cursor": {
+      "from": {
+        "line": 70,
+        "ch": 5
+      },
+      "to": {
+        "line": 70,
+        "ch": 22
+      }
+    },
+    "expandedKeys": [
+      "item-2-5",
+      "item-2-0"
+    ]
+  },
+  "01-Diary/本周事务/拉盖尔高斯激光特征.md": {
+    "scroll": 0,
+    "cursor": {
+      "from": {
+        "line": 8,
+        "ch": 0
+      },
+      "to": {
+        "line": 8,
+        "ch": 0
+      }
+    },
+    "expandedKeys": []
+  },
+  "01-Diary/本周事务/拉盖尔高斯激光与常规高斯光束的根本区别体现于电场表达式的结构之中.md": {
+    "scroll": 0,
+    "cursor": {
+      "from": {
+        "line": 7,
+        "ch": 9
+      },
+      "to": {
+        "line": 7,
+        "ch": 9
+      }
+    },
+    "expandedKeys": []
+  },
+  "Clippings/高斯光束 - 维基百科，自由的百科全书.md": {
+    "scroll": 17.083333333333332,
+    "cursor": {
+      "from": {
+        "line": 51,
+        "ch": 30
+      },
+      "to": {
+        "line": 51,
+        "ch": 37
+      }
+    },
+    "expandedKeys": [
+      "item-2-1",
+      "item-2-8"
+    ]
+  },
+  "Clippings/高斯光束 - 维基百科.md": {
+    "scroll": 22.034505208333332,
+    "cursor": {
+      "from": {
+        "line": 51,
+        "ch": 30
+      },
+      "to": {
+        "line": 51,
+        "ch": 37
+      }
+    },
+    "expandedKeys": [
+      "item-2-1",
+      "item-2-8"
+    ]
+  },
+  "Clippings/瑞利距离 - 维基百科，自由的百科全书.md": {
+    "scroll": 47.219899062725304,
+    "cursor": {
+      "from": {
+        "line": 19,
+        "ch": 5
+      },
+      "to": {
+        "line": 19,
+        "ch": 5
+      }
+    },
+    "expandedKeys": []
+  },
+  "01-Diary/本周事务/拉盖尔-高斯（LG）模式电场表达式.md": {
+    "scroll": 18.494128140330012,
+    "cursor": {
+      "from": {
+        "line": 39,
+        "ch": 15
+      },
+      "to": {
+        "line": 39,
+        "ch": 15
+      }
+    },
+    "expandedKeys": [
+      "item-3-0"
+    ]
+  },
+  "01-Diary/本周事务/圆偏振左右旋两种定义.md": {
+    "scroll": 3.284789644012945,
+    "cursor": {
+      "from": {
+        "line": 7,
+        "ch": 146
+      },
+      "to": {
+        "line": 7,
+        "ch": 146
+      }
+    },
+    "expandedKeys": []
+  },
+  "03-Areas/拉盖尔-高斯（LG）模式电场表达式.md": {
+    "scroll": 0,
+    "cursor": {
+      "from": {
+        "line": 7,
+        "ch": 4
+      },
+      "to": {
+        "line": 7,
+        "ch": 4
+      }
+    },
+    "expandedKeys": [
+      "item-3-0"
+    ]
+  },
+  "03-Areas/左右手定制判断电场矢量旋转方向.md": {
+    "scroll": 0,
+    "cursor": {
+      "from": {
+        "line": 13,
+        "ch": 7
+      },
+      "to": {
+        "line": 13,
+        "ch": 17
+      }
+    },
+    "expandedKeys": []
+  },
+  "03-Areas/1909年Poynting发现圆极化的激光带有自旋角动量.md": {
+    "scroll": 1.5434083601286173,
+    "cursor": {
+      "from": {
+        "line": 16,
+        "ch": 11
+      },
+      "to": {
+        "line": 16,
+        "ch": 11
+      }
+    },
+    "expandedKeys": []
+  },
+  "01-Diary/日志存档/2026-05-20.md": {
+    "scroll": 0,
+    "cursor": {
+      "from": {
+        "line": 5,
+        "ch": 0
+      },
+      "to": {
+        "line": 5,
+        "ch": 0
+      }
+    },
+    "expandedKeys": []
+  },
+  "LiteratureNotes/saito2023Spin.md": {
+    "scroll": 12.715658397882144,
+    "cursor": {
+      "from": {
+        "line": 10,
+        "ch": 0
+      },
+      "to": {
+        "line": 10,
+        "ch": 0
+      }
+    },
+    "expandedKeys": []
+  },
+  "LiteratureNotes/allen1992Orbital.md": {
+    "scroll": 0,
+    "cursor": {
+      "from": {
+        "line": 14,
+        "ch": 2
+      },
+      "to": {
+        "line": 14,
+        "ch": 2
+      }
+    },
+    "expandedKeys": []
+  },
+  "01-Diary/本周事务/左右旋的普朗克量.md": {
+    "scroll": 0,
+    "cursor": {
+      "from": {
+        "line": 9,
+        "ch": 0
+      },
+      "to": {
+        "line": 9,
+        "ch": 0
+      }
+    },
+    "expandedKeys": []
+  },
+  "01-Diary/本周事务/明天的讲稿.md": {
+    "scroll": 3.9644012944983817,
+    "cursor": {
+      "from": {
+        "line": 24,
+        "ch": 42
+      },
+      "to": {
+        "line": 24,
+        "ch": 42
+      }
+    },
+    "expandedKeys": []
+  },
+  "01-Diary/日志存档/2026-05-23.md": {
+    "scroll": 0,
+    "cursor": {
+      "from": {
+        "line": 12,
+        "ch": 0
+      },
+      "to": {
+        "line": 12,
+        "ch": 0
+      }
+    },
+    "expandedKeys": []
+  },
+  "LiteratureNotes/wei2026Pulseduration.md": {
+    "scroll": 0,
+    "cursor": {
+      "from": {
+        "line": 11,
+        "ch": 0
+      },
+      "to": {
+        "line": 11,
+        "ch": 0
+      }
+    },
+    "expandedKeys": []
+  },
+  "01-Diary/日志存档/2026-05-25.md": {
+    "scroll": 2.3983739837398375,
+    "cursor": {
+      "from": {
+        "line": 5,
+        "ch": 0
+      },
+      "to": {
+        "line": 5,
+        "ch": 0
+      }
+    },
+    "expandedKeys": []
+  },
+  "Clippings/光子的轨道角动量.md": {
+    "scroll": 87.40710556475233,
+    "cursor": {
+      "from": {
+        "line": 33,
+        "ch": 16
+      },
+      "to": {
+        "line": 33,
+        "ch": 16
+      }
+    },
+    "expandedKeys": []
+  },
+  "01-Diary/日志存档/2026-05-26.md": {
+    "scroll": 0,
+    "cursor": {
+      "from": {
+        "line": 5,
+        "ch": 0
+      },
+      "to": {
+        "line": 5,
+        "ch": 0
+      }
+    },
+    "expandedKeys": []
+  },
+  "00-MOC/标签分类.md": {
+    "scroll": 0,
+    "cursor": {
+      "from": {
+        "line": 7,
+        "ch": 0
+      },
+      "to": {
+        "line": 7,
+        "ch": 0
+      }
+    },
+    "expandedKeys": []
+  },
+  "01-Diary/本周事务/有质动力本质上是光压.md": {
+    "scroll": 0,
+    "cursor": {
+      "from": {
+        "line": 13,
+        "ch": 61
+      },
+      "to": {
+        "line": 13,
+        "ch": 60
+      }
+    },
+    "expandedKeys": []
+  },
+  "01-Diary/本周事务/有质动力的本质上是光压.md": {
+    "scroll": 0,
+    "cursor": {
+      "from": {
+        "line": 12,
+        "ch": 64
+      },
+      "to": {
+        "line": 12,
+        "ch": 0
+      }
+    },
+    "expandedKeys": []
+  },
+  "01-Diary/本周事务/本科采访.md": {
+    "scroll": 0,
+    "cursor": {
+      "from": {
+        "line": 17,
+        "ch": 68
+      },
+      "to": {
+        "line": 17,
+        "ch": 68
+      }
+    },
+    "expandedKeys": []
+  },
+  "01-Diary/本周事务/自聚焦效应不改变焦斑大小.md": {
+    "scroll": 0,
+    "cursor": {
+      "from": {
+        "line": 13,
+        "ch": 59
+      },
+      "to": {
+        "line": 13,
+        "ch": 59
+      }
+    },
+    "expandedKeys": []
+  },
+  "04-Resources/01-people/闫文超.md": {
+    "scroll": 0.7936990624977481,
+    "cursor": {
+      "from": {
+        "line": 1,
+        "ch": 0
+      },
+      "to": {
+        "line": 2,
+        "ch": 0
+      }
+    },
+    "expandedKeys": []
+  },
+  "04-Resources/01-people/栗建兴.md": {
+    "scroll": 0,
+    "cursor": {
+      "from": {
+        "line": 2,
+        "ch": 0
+      },
+      "to": {
+        "line": 3,
+        "ch": 0
+      }
+    },
+    "expandedKeys": []
+  },
+  "01-Diary/日志存档/2026-05-27.md": {
+    "scroll": 0,
+    "cursor": {
+      "from": {
+        "line": 11,
+        "ch": 11
+      },
+      "to": {
+        "line": 11,
+        "ch": 11
+      }
+    },
+    "expandedKeys": []
+  },
+  "03-Areas/202510082001 洛伦兹回旋运动回旋周期.md": {
+    "scroll": 0,
+    "cursor": {
+      "from": {
+        "line": 9,
+        "ch": 36
+      },
+      "to": {
+        "line": 7,
+        "ch": 45
+      }
+    },
+    "expandedKeys": []
+  },
+  "03-Areas/202510231123 CFL条件概念.md": {
+    "scroll": 0,
+    "cursor": {
+      "from": {
+        "line": 5,
+        "ch": 0
+      },
+      "to": {
+        "line": 5,
+        "ch": 0
+      }
+    },
+    "expandedKeys": []
+  },
+  "03-Areas/202510231925 相速度与折射率n.md": {
+    "scroll": 0,
+    "cursor": {
+      "from": {
+        "line": 4,
+        "ch": 0
+      },
+      "to": {
+        "line": 4,
+        "ch": 0
+      }
+    },
+    "expandedKeys": []
+  },
+  "03-Areas/202510281517 同步辐射的来源与观测.md": {
+    "scroll": 0,
+    "cursor": {
+      "from": {
+        "line": 11,
+        "ch": 65
+      },
+      "to": {
+        "line": 11,
+        "ch": 65
+      }
+    },
+    "expandedKeys": []
+  },
+  "03-Areas/圆偏振激光比线偏振激光更容易产生稳定的相对论透明.md": {
+    "scroll": 0,
+    "cursor": {
+      "from": {
+        "line": 7,
+        "ch": 0
+      },
+      "to": {
+        "line": 7,
+        "ch": 0
+      }
+    },
+    "expandedKeys": []
+  },
+  "03-Areas/谐波高频成分越多，相干叠加下脉冲就会越短.md": {
+    "scroll": 0,
+    "cursor": {
+      "from": {
+        "line": 7,
+        "ch": 0
+      },
+      "to": {
+        "line": 7,
+        "ch": 0
+      }
+    },
+    "expandedKeys": []
+  },
+  "03-Areas/双生子谬论被“加速度”打破.md": {
+    "scroll": 0,
+    "cursor": {
+      "from": {
+        "line": 3,
+        "ch": 0
+      },
+      "to": {
+        "line": 3,
+        "ch": 0
+      }
+    },
+    "expandedKeys": []
+  },
+  "03-Areas/关于能量峰值归一化.md": {
+    "scroll": 0,
+    "cursor": {
+      "from": {
+        "line": 6,
+        "ch": 0
+      },
+      "to": {
+        "line": 6,
+        "ch": 0
+      }
+    },
+    "expandedKeys": []
+  },
+  "03-Areas/DLA机制中角分布——低效双叶高效单叶，降低能够转为高效.md": {
+    "scroll": 0,
+    "cursor": {
+      "from": {
+        "line": 7,
+        "ch": 0
+      },
+      "to": {
+        "line": 7,
+        "ch": 0
+      }
+    },
+    "expandedKeys": []
+  },
+  "03-Areas/在QED区域，可以通过计算电子的运动轨迹计算通过黎纳-维谢势计算辐射 4.md": {
+    "scroll": 0,
+    "cursor": {
+      "from": {
+        "line": 7,
+        "ch": 0
+      },
+      "to": {
+        "line": 7,
+        "ch": 0
+      }
+    },
+    "expandedKeys": []
+  },
+  "03-Areas/光子亮度.md": {
+    "scroll": 0,
+    "cursor": {
+      "from": {
+        "line": 7,
+        "ch": 0
+      },
+      "to": {
+        "line": 7,
+        "ch": 0
+      }
+    },
+    "expandedKeys": []
+  },
+  "03-Areas/基准测试、扩展与开放性问题.md": {
+    "scroll": 0,
+    "cursor": {
+      "from": {
+        "line": 7,
+        "ch": 0
+      },
+      "to": {
+        "line": 7,
+        "ch": 0
+      }
+    },
+    "expandedKeys": []
+  },
+  "03-Areas/betatron辐射方案参数对比.md": {
+    "scroll": 0,
+    "cursor": {
+      "from": {
+        "line": 10,
+        "ch": 0
+      },
+      "to": {
+        "line": 10,
+        "ch": 0
+      }
+    },
+    "expandedKeys": []
+  },
+  "03-Areas/单激光全光学康普顿散射源.md": {
+    "scroll": 0,
+    "cursor": {
+      "from": {
+        "line": 7,
+        "ch": 0
+      },
+      "to": {
+        "line": 7,
+        "ch": 0
+      }
+    },
+    "expandedKeys": []
+  },
+  "03-Areas/量子非线性程度是用量子非线性参数表示.md": {
+    "scroll": 0,
+    "cursor": {
+      "from": {
+        "line": 17,
+        "ch": 12
+      },
+      "to": {
+        "line": 17,
+        "ch": 12
+      }
+    },
+    "expandedKeys": []
+  },
+  "03-Areas/圆偏振左右旋两种定义.md": {
+    "scroll": 0,
+    "cursor": {
+      "from": {
+        "line": 7,
+        "ch": 0
+      },
+      "to": {
+        "line": 7,
+        "ch": 0
+      }
+    },
+    "expandedKeys": []
+  },
+  "03-Areas/左右旋的普朗克量.md": {
+    "scroll": 0,
+    "cursor": {
+      "from": {
+        "line": 7,
+        "ch": 0
+      },
+      "to": {
+        "line": 7,
+        "ch": 0
+      }
+    },
+    "expandedKeys": []
+  },
+  "03-Areas/非微扰强激光场QED中的计算框架.md": {
+    "scroll": 0,
+    "cursor": {
+      "from": {
+        "line": 7,
+        "ch": 0
+      },
+      "to": {
+        "line": 7,
+        "ch": 0
+      }
+    },
+    "expandedKeys": []
+  },
+  "03-Areas/202508241911 少周期光脉冲的制备.md": {
+    "scroll": 0,
+    "cursor": {
+      "from": {
+        "line": 6,
+        "ch": 0
+      },
+      "to": {
+        "line": 6,
+        "ch": 0
+      }
+    },
+    "expandedKeys": []
+  },
+  "01-Diary/日志存档/2025年/2025-08-20.md": {
+    "scroll": 11.652487382840663,
+    "cursor": {
+      "from": {
+        "line": 26,
+        "ch": 0
+      },
+      "to": {
+        "line": 26,
+        "ch": 0
+      }
+    },
+    "expandedKeys": []
+  },
+  "03-Areas/麦克斯韦方程组和洛伦兹力方程.md": {
+    "scroll": 0,
+    "cursor": {
+      "from": {
+        "line": 33,
+        "ch": 6
+      },
+      "to": {
+        "line": 33,
+        "ch": 6
+      }
+    },
+    "expandedKeys": []
+  },
+  "01-Diary/本周事务/激光发展历史.md": {
+    "scroll": 0,
+    "cursor": {
+      "from": {
+        "line": 10,
+        "ch": 6
+      },
+      "to": {
+        "line": 10,
+        "ch": 6
+      }
+    },
+    "expandedKeys": []
+  },
+  "LiteratureNotes/yu2024Bright.md": {
+    "scroll": 64.1611639046131,
+    "cursor": {
+      "from": {
+        "line": 92,
+        "ch": 0
+      },
+      "to": {
+        "line": 92,
+        "ch": 0
+      }
+    },
+    "expandedKeys": []
+  },
+  "03-Areas/论文写作.md": {
+    "scroll": 0,
+    "cursor": {
+      "from": {
+        "line": 7,
+        "ch": 0
+      },
+      "to": {
+        "line": 7,
+        "ch": 0
+      }
+    },
+    "expandedKeys": []
+  },
+  "03-Areas/量子修正.md": {
+    "scroll": 78.17991727941177,
+    "cursor": {
+      "from": {
+        "line": 7,
+        "ch": 0
+      },
+      "to": {
+        "line": 7,
+        "ch": 0
+      }
+    },
+    "expandedKeys": []
+  },
+  "03-Areas/202509271504 空泡加速.md": {
+    "scroll": 0,
+    "cursor": {
+      "from": {
+        "line": 9,
+        "ch": 0
+      },
+      "to": {
+        "line": 9,
+        "ch": 0
+      }
+    },
+    "expandedKeys": []
+  },
+  "03-Areas/202507040945 激光的应用.md": {
+    "scroll": 0,
+    "cursor": {
+      "from": {
+        "line": 9,
+        "ch": 20
+      },
+      "to": {
+        "line": 9,
+        "ch": 20
+      }
+    },
+    "expandedKeys": []
+  },
+  "03-Areas/202509272326 激光同向传播的电子同步辐射.md": {
+    "scroll": 0,
+    "cursor": {
+      "from": {
+        "line": 7,
+        "ch": 64
+      },
+      "to": {
+        "line": 7,
+        "ch": 64
+      }
+    },
+    "expandedKeys": []
+  },
+  "LiteratureNotes/stark2016Enhanced.md": {
+    "scroll": 0,
+    "cursor": {
+      "from": {
+        "line": 9,
+        "ch": 135
+      },
+      "to": {
+        "line": 9,
+        "ch": 135
+      }
+    },
+    "expandedKeys": []
+  },
+  "03-Areas/量子非线性参数表示量子非线性程度的强弱，可以估算.md": {
+    "scroll": 0,
+    "cursor": {
+      "from": {
+        "line": 17,
+        "ch": 12
+      },
+      "to": {
+        "line": 17,
+        "ch": 12
+      }
+    },
+    "expandedKeys": []
+  },
+  "02-Projects/01-学习室手册/python全局设置.md": {
+    "scroll": 4.762463343108505,
+    "cursor": {
+      "from": {
+        "line": 8,
+        "ch": 0
+      },
+      "to": {
+        "line": 8,
+        "ch": 0
+      }
+    },
+    "expandedKeys": []
+  },
+  "02-Projects/01-学习室手册/python科学计数法.md": {
+    "scroll": 0,
+    "cursor": {
+      "from": {
+        "line": 10,
+        "ch": 0
+      },
+      "to": {
+        "line": 10,
+        "ch": 0
+      }
+    },
+    "expandedKeys": []
+  },
+  "02-Projects/01-学习室手册/matplotlibrc个人绘图方案的配置笔记.md": {
+    "scroll": 163.89388020833334,
+    "cursor": {
+      "from": {
+        "line": 306,
+        "ch": 0
+      },
+      "to": {
+        "line": 306,
+        "ch": 0
+      }
+    },
+    "expandedKeys": []
+  },
+  "01-Diary/日志存档/2026-05-28.md": {
+    "scroll": 0,
+    "cursor": {
+      "from": {
+        "line": 9,
+        "ch": 62
+      },
+      "to": {
+        "line": 8,
+        "ch": 0
+      }
+    },
+    "expandedKeys": []
+  },
+  "ZtTemplates/zt-cite2.eta.md": {
+    "scroll": 0,
+    "cursor": {
+      "from": {
+        "line": 0,
+        "ch": 0
+      },
+      "to": {
+        "line": 0,
+        "ch": 0
+      }
+    },
+    "expandedKeys": []
+  },
+  "ZtTemplates/zt-cite.eta.md": {
+    "scroll": 0,
+    "cursor": {
+      "from": {
+        "line": 0,
+        "ch": 0
+      },
+      "to": {
+        "line": 0,
+        "ch": 0
+      }
+    },
+    "expandedKeys": []
+  },
+  "ZtTemplates/zt-colored.eta.md": {
+    "scroll": 0,
+    "cursor": {
+      "from": {
+        "line": 0,
+        "ch": 0
+      },
+      "to": {
+        "line": 0,
+        "ch": 0
+      }
+    },
+    "expandedKeys": []
+  },
+  "ZtTemplates/zt-annot.eta.md": {
+    "scroll": 0,
+    "cursor": {
+      "from": {
+        "line": 6,
+        "ch": 7
+      },
+      "to": {
+        "line": 6,
+        "ch": 7
+      }
+    },
+    "expandedKeys": []
+  },
+  "ZtTemplates/zt-annots.eta.md": {
+    "scroll": 0,
+    "cursor": {
+      "from": {
+        "line": 2,
+        "ch": 7
+      },
+      "to": {
+        "line": 2,
+        "ch": 7
+      }
+    },
+    "expandedKeys": []
+  },
+  "ZtTemplates/zt-field.eta.md": {
+    "scroll": 0,
+    "cursor": {
+      "from": {
+        "line": 1,
+        "ch": 27
+      },
+      "to": {
+        "line": 1,
+        "ch": 10
+      }
+    },
+    "expandedKeys": []
+  },
+  "ZtTemplates/zt-note.eta.md": {
+    "scroll": 0,
+    "cursor": {
+      "from": {
+        "line": 0,
+        "ch": 2
+      },
+      "to": {
+        "line": 0,
+        "ch": 17
+      }
+    },
+    "expandedKeys": []
+  },
+  "03-Areas/光子的轨道角动量.md": {
+    "scroll": 87.40710556475233,
+    "cursor": {
+      "from": {
+        "line": 33,
+        "ch": 16
+      },
+      "to": {
+        "line": 33,
+        "ch": 16
+      }
+    },
+    "expandedKeys": []
+  },
+  "98-Templates/ZtTemplates/zt-cite2.eta.md": {
+    "scroll": 0,
+    "cursor": {
+      "from": {
+        "line": 0,
+        "ch": 79
+      },
+      "to": {
+        "line": 0,
+        "ch": 0
+      }
+    },
+    "expandedKeys": []
+  },
+  "98-Templates/ZtTemplates/zt-colored.eta.md": {
+    "scroll": 0,
+    "cursor": {
+      "from": {
+        "line": 3,
+        "ch": 26
+      },
+      "to": {
+        "line": 3,
+        "ch": 26
+      }
+    },
+    "expandedKeys": []
+  },
+  "98-Templates/ZtTemplates/zt-cite.eta.md": {
+    "scroll": 0,
+    "cursor": {
+      "from": {
+        "line": 0,
+        "ch": 2
+      },
+      "to": {
+        "line": 0,
+        "ch": 2
+      }
+    },
+    "expandedKeys": []
+  },
+  "98-Templates/ZtTemplates/zt-annot.eta.md": {
+    "scroll": 0,
+    "cursor": {
+      "from": {
+        "line": 8,
+        "ch": 0
+      },
+      "to": {
+        "line": 8,
+        "ch": 0
+      }
+    },
+    "expandedKeys": []
+  },
+  "98-Templates/ZtTemplates/zt-annots.eta.md": {
+    "scroll": 0,
+    "cursor": {
+      "from": {
+        "line": 2,
+        "ch": 7
+      },
+      "to": {
+        "line": 2,
+        "ch": 7
+      }
+    },
+    "expandedKeys": []
+  },
+  "98-Templates/ZtTemplates/zt-field.eta.md": {
+    "scroll": 0,
+    "cursor": {
+      "from": {
+        "line": 0,
+        "ch": 23
+      },
+      "to": {
+        "line": 0,
+        "ch": 8
+      }
+    },
+    "expandedKeys": []
+  },
+  "98-Templates/文献比较.md": {
+    "scroll": 0,
+    "cursor": {
+      "from": {
+        "line": 6,
+        "ch": 7
+      },
+      "to": {
+        "line": 6,
+        "ch": 7
+      }
+    },
+    "expandedKeys": []
+  },
+  "97-Assets/ZtImgExcerpt\n/yu2024Bright.md": {
+    "scroll": 0,
+    "cursor": {
+      "from": {
+        "line": 7,
+        "ch": 0
+      },
+      "to": {
+        "line": 7,
+        "ch": 0
+      }
+    },
+    "expandedKeys": []
+  },
+  "LiteratureNotes/yang2025Generation.md": {
+    "scroll": 0,
+    "cursor": {
+      "from": {
+        "line": 5,
+        "ch": 0
+      },
+      "to": {
+        "line": 5,
+        "ch": 0
+      }
+    },
+    "expandedKeys": []
+  },
+  "98-Templates/ZtTemplates/zt-note.eta.md": {
+    "scroll": 0,
+    "cursor": {
+      "from": {
+        "line": 2,
+        "ch": 28
+      },
+      "to": {
+        "line": 2,
+        "ch": 0
+      }
+    },
+    "expandedKeys": []
+  },
+  "02-Projects/01-学习室手册/SSH 与 Git 深入笔记.md": {
+    "scroll": 264.78515625,
+    "cursor": {
+      "from": {
+        "line": 8,
+        "ch": 0
+      },
+      "to": {
+        "line": 8,
+        "ch": 0
+      }
+    },
+    "expandedKeys": []
+  },
+  "01-Diary/本周事务/未命名看板.md": {
+    "scroll": 0,
+    "cursor": {
+      "from": {
+        "line": 5,
+        "ch": 0
+      },
+      "to": {
+        "line": 5,
+        "ch": 0
+      }
+    },
+    "expandedKeys": []
+  },
+  "01-Diary/本周事务/- [ ] 阅读一篇文献.md": {
+    "scroll": 0,
+    "cursor": {
+      "from": {
+        "line": 7,
+        "ch": 0
+      },
+      "to": {
+        "line": 7,
+        "ch": 0
+      }
+    },
+    "expandedKeys": []
+  },
+  "01-Diary/日志存档/2026-05-29.md": {
+    "scroll": 3.7601626016260163,
+    "cursor": {
+      "from": {
+        "line": 12,
+        "ch": 27
+      },
+      "to": {
+        "line": 12,
+        "ch": 27
+      }
+    },
+    "expandedKeys": []
+  },
+  "01-Diary/本周事务/vim.md": {
+    "scroll": 4.100323624595469,
+    "cursor": {
+      "from": {
+        "line": 31,
+        "ch": 0
+      },
+      "to": {
+        "line": 31,
+        "ch": 0
+      }
+    },
+    "expandedKeys": []
+  },
+  "Clippings/QED block.md": {
+    "scroll": 0,
+    "cursor": {
+      "from": {
+        "line": 63,
+        "ch": 113
+      },
+      "to": {
+        "line": 63,
+        "ch": 213
+      }
+    },
+    "expandedKeys": []
+  },
+  "LiteratureNotes/arber2015Contemporary.md": {
+    "scroll": 0,
+    "cursor": {
+      "from": {
+        "line": 7,
+        "ch": 66
+      },
+      "to": {
+        "line": 7,
+        "ch": 2
+      }
+    },
+    "expandedKeys": []
+  },
+  "01-Diary/本周事务/在QED-PIC模拟中，光子和经典电磁波之间的联系是如何？.md": {
+    "scroll": 0,
+    "cursor": {
+      "from": {
+        "line": 7,
+        "ch": 0
+      },
+      "to": {
+        "line": 7,
+        "ch": 0
+      }
+    },
+    "expandedKeys": []
+  },
+  "01-Diary/本周事务/在QED-PIC模拟中，光子和经典电磁波是如何处理分离.md": {
+    "scroll": 0,
+    "cursor": {
+      "from": {
+        "line": 10,
+        "ch": 0
+      },
+      "to": {
+        "line": 9,
+        "ch": 0
+      }
+    },
+    "expandedKeys": []
+  },
+  "03-Areas/在QED-PIC模拟中，光子和经典电磁波是如何处理分离.md": {
+    "scroll": 0,
+    "cursor": {
+      "from": {
+        "line": 17,
+        "ch": 0
+      },
+      "to": {
+        "line": 17,
+        "ch": 0
+      }
+    },
+    "expandedKeys": []
+  },
+  "03-Areas/在QED-PIC模拟中依赖尺度的不同将电磁场分解为低频和高频分量来大幅简化.md": {
+    "scroll": 0.2057877813504823,
+    "cursor": {
+      "from": {
+        "line": 12,
+        "ch": 175
+      },
+      "to": {
+        "line": 8,
+        "ch": 0
+      }
+    },
+    "expandedKeys": []
+  },
+  "01-Diary/本周事务/QED-PIC辐射辐射率的物理近似基础.md": {
+    "scroll": 0,
+    "cursor": {
+      "from": {
+        "line": 9,
+        "ch": 16
+      },
+      "to": {
+        "line": 9,
+        "ch": 16
+      }
+    },
+    "expandedKeys": []
+  },
+  "01-Diary/本周事务/QED-PIC辐射辐射率的物理近似的两个假设.md": {
+    "scroll": 0,
+    "cursor": {
+      "from": {
+        "line": 9,
+        "ch": 16
+      },
+      "to": {
+        "line": 9,
+        "ch": 29
+      }
+    },
+    "expandedKeys": []
+  },
+  "01-Diary/本周事务/QED-PIC辐射辐射率的物理近似的两个假设，场恒定与依赖参数.md": {
+    "scroll": 25.788297872340426,
+    "cursor": {
+      "from": {
+        "line": 36,
+        "ch": 6
+      },
+      "to": {
+        "line": 36,
+        "ch": 6
       }
     },
     "expandedKeys": []

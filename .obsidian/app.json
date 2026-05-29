@@ -11,7 +11,7 @@
   "alwaysUpdateLinks": true,
   "foldIndent": true,
   "foldHeading": true,
-  "showLineNumber": false,
+  "showLineNumber": true,
   "newFileLocation": "folder",
   "newFileFolderPath": "01-Diary/本周事务",
   "fileSortOrder": "alphabetical",
@@ -22,5 +22,6 @@
   "showFrontmatter": true,
   "vimMode": false,
   "strictLineBreaks": true,
-  "openBehavior": "daily"
+  "openBehavior": "daily",
+  "readableLineLength": true
 }

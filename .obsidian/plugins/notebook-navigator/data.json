@@ -200,6 +200,10 @@
   "defaultFolderSort": "modified-desc",
   "propertySortKey": "",
   "propertySortSecondary": "title",
+  "manualSortPropertyKey": "sort_index",
+  "manualSortGroupHeaderProperty": "group_header",
+  "manualSortNewNotePlacement": "below-selected-note",
+  "confirmBeforeManualSort": true,
   "revealFileOnListChanges": true,
   "listPaneTitle": "header",
   "noteGrouping": "date",
@@ -261,7 +265,11 @@
   "showPropertiesOnSeparateRows": false,
   "enablePropertyInternalLinks": true,
   "enablePropertyExternalLinks": true,
-  "notePropertyType": "none",
+  "textCountDisplay": "none",
+  "textCountPlacement": "title",
+  "characterCountSpaces": "include",
+  "wordCountTargetProperty": "word-goal",
+  "showWordCountPercentage": false,
   "showFileDate": true,
   "alphabeticalDateMode": "modified",
   "showParentFolder": true,
@@ -284,6 +292,7 @@
   "calendarLeftPlacement": "navigation",
   "calendarWeeksToShow": 2,
   "calendarIntegrationMode": "daily-notes",
+  "calendarPeriodicNotesLocaleSource": "calendar",
   "calendarCustomFilePattern": "YYYY/YYYYMMDD",
   "calendarCustomWeekPattern": "gggg/[W]ww",
   "calendarCustomMonthPattern": "YYYY/YYYYMM",
@@ -465,6 +474,10 @@
     },
     "03-Areas": {
       "titleRows": 2
+    },
+    "01-Diary/本周事务": {
+      "groupBy": "date",
+      "titleRows": 2
     }
   },
   "tagIcons": {},
@@ -504,7 +517,7 @@
     "#404040",
     "#404040"
   ],
-  "lastShownVersion": "2.6.6",
+  "lastShownVersion": "3.0.1",
   "rootFolderOrder": [],
   "rootTagOrder": [],
   "rootPropertyOrder": []
